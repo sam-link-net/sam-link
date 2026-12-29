@@ -1,7 +1,0 @@
-      <div class="partner-badge">
-        <svg viewBox="0 0 200 200" xmlns="http://w3.org">
-          <rect width="200" height="200" fill="#7c4dff" />
-          <path d="M 92 44 H 132 C 136 44, 138 48, 136 52 L 128 65 H 112 L 101 85 H 124 C 128 85, 130 89, 127 93 L 82 154 C 79 158, 73 155, 75 150 L 90 106 H 66 C 62 106, 60 102, 62 98 L 86 48 C 87 45, 89 44, 92 44 Z" fill="#ffffff" />
-        </svg>
-        <span>Ultra-Fast Fiber &amp; Web Hosting</span>
-      </div>
